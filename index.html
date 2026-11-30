@@ -32,7 +32,7 @@ h2.sec{text-align:center;color:var(--b1);font-size:1.8rem;margin-bottom:.25rem}
 .fbox p{font-size:.85rem;color:var(--mut)}
 .gh{background:linear-gradient(135deg,#EFE6DD,#E5D6C7);border-radius:22px;padding:1.8rem 1.2rem;text-align:center;border:1px solid #D7C4B2;margin:1.5rem 0}
 .stars{font-size:1.6rem;margin:.8rem 0;cursor:pointer}
-.ghbtn{display:inline-flex;align-items:center;gap:.5rem;background:var(--b1);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.6rem;border-radius:50px}
+.ghbtn{display:inline-flex;align-items:center;gap:.5rem;background:var(--b1);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.6rem;border-radius:50px}.ghbtn.review{margin-left:.5rem;background:var(--acc)}
 footer{background:var(--b1);color:#FFFDF9;text-align:center;padding:2rem 1rem;border-radius:28px 28px 0 0;margin-top:1.5rem}
 footer p{color:#D7C4B2;font-size:.9rem;margin-top:.3rem}
 </style>
@@ -82,11 +82,11 @@ footer p{color:#D7C4B2;font-size:.9rem;margin-top:.3rem}
   </div>
 
   <div class="gh">
-    <h3>Rate Us on GitHub ⭐</h3>
-    <p>Built by Grade 7 for <strong>The Drink Lab</strong>! Tap to rate or star our repo on GitHub.</p>
-    <div class="stars" onclick="document.getElementById('msg').innerText='Thanks for rating The Drink Lab 5/5! 🎉'">⭐⭐⭐⭐⭐</div>
-    <p id="msg" style="font-weight:700;color:var(--b1);margin-bottom:.8rem"></p>
-    <a href="https://github.com/Anant-dev-coder/drink-lab/issues/new?title=Rate%20The%20Drink%20Lab&body=My%20rating%3A%20%2F5%20stars%0A%0AWhat%20did%20you%20enjoy%3F%0A" target="_blank" rel="noopener noreferrer" class="ghbtn">⭐ Star / Rate Us on GitHub</a>
+    <h3>Star Us on GitHub ⭐</h3>
+    <p>Enjoying <strong>The Drink Lab</strong>? Visit our GitHub repository and tap <strong>Star</strong> to show your support.</p>
+    <div class="stars" aria-hidden="true">⭐⭐⭐⭐⭐</div>
+    <a href="https://github.com/Anant-dev-coder/drink-lab" target="_blank" rel="noopener noreferrer" class="ghbtn">⭐ Star us on GitHub</a>
+    <a href="https://github.com/Anant-dev-coder/drink-lab/issues/new?title=Visitor%20review%20-%20The%20Drink%20Lab&amp;body=Rating%3A%20%2F5%20stars%0A%0AReview%3A%0A%0AName%20(optional)%3A" target="_blank" rel="noopener noreferrer" class="ghbtn review">📝 Write a review</a>
   </div>
 </div>
 <footer>
