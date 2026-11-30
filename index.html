@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Drink Lab — Grade 7 Healthy Drinks</title>
+<style>
+:root{--bg:#F7F2EB;--card:#FFFDF9;--b1:#3E2723;--b2:#5D4037;--b3:#EFE6DD;--acc:#C68B59;--txt:#2C1E18;--mut:#6D5D55}
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+body{background:var(--bg);color:var(--txt);line-height:1.5}
+header{background:linear-gradient(135deg,var(--b1),var(--b2));color:#FFFDF9;text-align:center;padding:3rem 1rem 4rem;border-radius:0 0 32px 32px}
+.badge{display:inline-block;background:rgba(255,255,255,.15);color:#F5E6D3;font-size:.8rem;font-weight:700;letter-spacing:1px;padding:.35rem 1rem;border-radius:50px;margin-bottom:.8rem}
+header h1{font-size:2.8rem;letter-spacing:3px;font-weight:800;margin-bottom:.4rem}
+header p{color:#E6D7C8;margin-bottom:1.4rem}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 2rem;border-radius:50px}
+.wrap{max-width:880px;margin:0 auto;padding:1.5rem 1rem}
+.eco{background:var(--b3);border:2px dashed var(--acc);border-radius:18px;padding:1rem;text-align:center;margin:-2.5rem auto 2rem;box-shadow:0 6px 18px rgba(62,39,35,.08)}
+h2.sec{text-align:center;color:var(--b1);font-size:1.8rem;margin-bottom:.25rem}
+.sub{text-align:center;color:var(--mut);font-size:.9rem;margin-bottom:1.8rem}
+.card{background:var(--card);border-radius:20px;padding:1.5rem;margin-bottom:1.5rem;border:1px solid #EAE0D5;box-shadow:0 4px 16px rgba(62,39,35,.05)}
+.chead{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--b3);padding-bottom:.6rem;margin-bottom:.8rem;color:var(--b1)}
+.sizes,.prices{display:flex;gap:.6rem;flex-shrink:0}
+.sizes span,.pill{width:40px;text-align:center;font-weight:700;font-size:.88rem;color:var(--b1)}
+.pill{background:var(--b3);padding:.3rem 0;border-radius:8px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;border-bottom:1px solid #F0E7DD}
+.row:last-child{border:none;padding-bottom:0}
+.name{font-weight:700;font-size:1.05rem}
+.tag{background:var(--acc);color:#fff;font-size:.68rem;padding:.15rem .45rem;border-radius:5px;margin-left:.3rem;vertical-align:middle}
+.desc{font-size:.86rem;color:var(--mut);padding-right:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:2rem 0}
+.fbox{background:var(--card);padding:1.25rem;border-radius:18px;text-align:center;border:1px solid #EAE0D5}
+.fbox h3{color:var(--b1);margin:.4rem 0 .2rem;font-size:1.05rem}
+.fbox p{font-size:.85rem;color:var(--mut)}
+.gh{background:linear-gradient(135deg,#EFE6DD,#E5D6C7);border-radius:22px;padding:1.8rem 1.2rem;text-align:center;border:1px solid #D7C4B2;margin:1.5rem 0}
+.stars{font-size:1.6rem;margin:.8rem 0;cursor:pointer}
+.ghbtn{display:inline-flex;align-items:center;gap:.5rem;background:var(--b1);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.6rem;border-radius:50px}
+footer{background:var(--b1);color:#FFFDF9;text-align:center;padding:2rem 1rem;border-radius:28px 28px 0 0;margin-top:1.5rem}
+footer p{color:#D7C4B2;font-size:.9rem;margin-top:.3rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="badge">🧪 GRADE 7 STALL • NO STOVES • NO BLENDERS</div>
+  <h1>THE DRINK LAB</h1>
+  <p>100% Natural • Zero Refined Sugar • Hand-Shaken Formulas</p>
+  <a href="#menu" class="btn">Explore Menu</a>
+</header>
+<div class="wrap">
+  <div class="eco"><strong>🌱 ECO-LAB BONUS:</strong> Bring your own reusable bottle or tumbler and get <strong>₹5 OFF</strong> any size!</div>
+  <h2 class="sec" id="menu">Lab Menu</h2>
+  <p class="sub"><strong>S:</strong> Small (200ml) • <strong>M:</strong> Medium (300ml) • <strong>L:</strong> Large (400ml)</p>
+
+  <div class="card">
+    <div class="chead"><h3>🧪 Hydrating Coolers</h3><div class="sizes"><span>S</span><span>M</span><span>L</span></div></div>
+    <div class="row"><div><div class="name">Tropical Boost <span class="tag">TOP PICK</span></div><div class="desc">Chilled coconut water, fresh lime, crushed mint & chia seeds</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+    <div class="row"><div><div class="name">Melon Smash</div><div class="desc">Hand-crushed fresh watermelon, lime & cooling mint</div></div><div class="prices"><div class="pill">₹30</div><div class="pill">₹40</div><div class="pill">₹55</div></div></div>
+    <div class="row"><div><div class="name">Garden Chill</div><div class="desc">Crisp cucumber, lemon, wildflower honey & fresh basil</div></div><div class="prices"><div class="pill">₹30</div><div class="pill">₹40</div><div class="pill">₹55</div></div></div>
+    <div class="row"><div><div class="name">Pink Sunset</div><div class="desc">100% pomegranate juice layered with coconut water & lime</div></div><div class="prices"><div class="pill">₹45</div><div class="pill">₹60</div><div class="pill">₹75</div></div></div>
+    <div class="row"><div><div class="name">Citrus Coco Splash</div><div class="desc">Pure sweet lime juice shaken with coconut water & mint</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><h3>✨ Sparkling & Iced Teas</h3><div class="sizes"><span>S</span><span>M</span><span>L</span></div></div>
+    <div class="row"><div><div class="name">Ruby Chill</div><div class="desc">Chilled hibiscus flower tea infused with honey & fresh lemon</div></div><div class="prices"><div class="pill">₹30</div><div class="pill">₹40</div><div class="pill">₹55</div></div></div>
+    <div class="row"><div><div class="name">Citrus Fizz</div><div class="desc">100% pure orange juice, sparkling water & chia seeds</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+    <div class="row"><div><div class="name">Berry Splash</div><div class="desc">Freshly mashed berries shaken with green tea & honey</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+    <div class="row"><div><div class="name">Honey Ginger Spritz</div><div class="desc">Sparkling water with fresh ginger juice, lemon & raw honey</div></div><div class="prices"><div class="pill">₹30</div><div class="pill">₹40</div><div class="pill">₹55</div></div></div>
+    <div class="row"><div><div class="name">Peach Glow Iced Tea</div><div class="desc">Brewed black tea over ice with natural peach pulp & honey</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><h3>🥛 Shaken Lab Lattes</h3><div class="sizes"><span>S</span><span>M</span><span>L</span></div></div>
+    <div class="row"><div><div class="name">Choco Shake-Up <span class="tag">TOP PICK</span></div><div class="desc">Chilled milk hand-shaken with pure unsweetened cacao & honey</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+    <div class="row"><div><div class="name">Strawberry Milk Cloud</div><div class="desc">Chilled milk shaken with fresh mashed strawberries & honey</div></div><div class="prices"><div class="pill">₹40</div><div class="pill">₹55</div><div class="pill">₹70</div></div></div>
+    <div class="row"><div><div class="name">Vanilla Bean Cloud</div><div class="desc">Chilled milk shaken frothy with pure vanilla extract & honey</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+    <div class="row"><div><div class="name">Cinnamon Honey Froth</div><div class="desc">Shaken iced milk topped with Ceylon cinnamon & honey drizzle</div></div><div class="prices"><div class="pill">₹35</div><div class="pill">₹50</div><div class="pill">₹65</div></div></div>
+  </div>
+
+  <div class="grid">
+    <div class="fbox"><div>🍯</div><h3>Zero Refined Sugar</h3><p>Sweetened only with pure raw honey and 100% real fruit.</p></div>
+    <div class="fbox"><div>🧪</div><h3>Hand-Shaken Fresh</h3><p>Mixed right in front of you with zero electricity.</p></div>
+    <div class="fbox"><div>♻️</div><h3>Recycle Your Cup</h3><p>Drop empty cups in the recycling bin after sipping!</p></div>
+  </div>
+
+  <div class="gh">
+    <h3>Rate Us on GitHub ⭐</h3>
+    <p>Built by Grade 7 for <strong>The Drink Lab</strong>! Tap to rate or star our repo on GitHub.</p>
+    <div class="stars" onclick="document.getElementById('msg').innerText='Thanks for rating The Drink Lab 5/5! 🎉'">⭐⭐⭐⭐⭐</div>
+    <p id="msg" style="font-weight:700;color:var(--b1);margin-bottom:.8rem"></p>
+    <a href="https://github.com/Anant-dev-coder/drink-lab/issues/new?title=Rate%20The%20Drink%20Lab&body=My%20rating%3A%20%2F5%20stars%0A%0AWhat%20did%20you%20enjoy%3F%0A" target="_blank" rel="noopener noreferrer" class="ghbtn">⭐ Star / Rate Us on GitHub</a>
+  </div>
+</div>
+<footer>
+  <h3>STAY HYDRATED. STAY NATURAL.</h3>
+  <p>Thank you for visiting <strong>THE DRINK LAB</strong> • Grade 7 Stall</p>
+</footer>
+</body>
+</html>
